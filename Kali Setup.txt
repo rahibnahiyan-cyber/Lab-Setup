@@ -30,7 +30,6 @@ code --install-extension mads-hartmann.bash-ide-vscode
 code --install-extension esbenp.prettier-vscode
 
 sudo apt install kdenlive libreoffice s-tui intel-gpu-tools vlc htop btop obs-studio mintstick gnome-disk-utility torbrowser-launcher -y
-im-config -n ibus
 
 nano ~/.zshrc
 Use # for disable it:-
